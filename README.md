@@ -2,6 +2,8 @@
 
 Two small checks for putting AI into real operations work, so people review only what the system can't confirm.
 
+![A rewrite that changed 1,250 to 1,200 and dropped @dana is rejected; review threshold chart](docs/hero.png)
+
 1. **Accept an AI rewrite only if it keeps every fact.** A model asked to polish a client update will sometimes round 1,250 to 1,200, drop a link, or invent a date. `acceptRewrite` compares the facts in the original and the rewrite (numbers, links, emails, @mentions, ISO dates, and any names you list) and falls back to the original, with the reason, if anything was lost or added.
 2. **Measure automation against people, then decide what still needs review.** `compare` scores automated results against the human answers for the same records, field by field. `reviewThreshold` finds the lowest confidence at which the automation meets your accuracy target, so records above it can skip review and the rest go to a person.
 
