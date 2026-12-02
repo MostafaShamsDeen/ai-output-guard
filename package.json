@@ -1,0 +1,10 @@
+{
+  "name": "ai-output-guard",
+  "version": "1.0.0",
+  "description": "Accept an AI rewrite only if it keeps every fact, and measure automated results against human ones to decide what still needs review.",
+  "main": "index.js",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "keywords": ["ai", "llm", "validation", "human-in-the-loop", "automation", "data-quality"],
+  "license": "MIT"
+}
